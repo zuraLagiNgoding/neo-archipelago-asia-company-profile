@@ -3,6 +3,14 @@ import img3 from "../img/projects/3.png";
 import img31 from "../img/projects/31.png";
 import img32 from "../img/projects/32.png";
 import img33 from "../img/projects/33.png";
+import img4 from "../img/projects/4.png";
+import img41 from "../img/projects/41.png";
+import img42 from "../img/projects/42.png";
+import img43 from "../img/projects/43.png";
+import img1 from "../img/projects/1.png";
+import img11 from "../img/projects/11.png";
+import img12 from "../img/projects/12.png";
+import img13 from "../img/projects/13.png";
 import img5 from "../img/projects/5.png";
 import img51 from "../img/projects/51.png";
 import img7 from "../img/projects/7.png";
@@ -19,25 +27,42 @@ import img93 from "../img/projects/93.jpg";
 import img94 from "../img/projects/94.jpg";
 import img95 from "../img/projects/95.png";
 import img96 from "../img/projects/96.png";
+import img2 from "../img/projects/2.png";
+import img21 from "../img/projects/21.png";
+import img22 from "../img/projects/22.png";
+import img23 from "../img/projects/23.png";
+import img24 from "../img/projects/24.png";
+import img25 from "../img/projects/25.png";
+import img26 from "../img/projects/26.png";
 import { BiLogoTypescript } from "react-icons/bi";
 import {
   RiJavascriptFill,
   RiNodejsLine,
   RiReactjsFill,
   RiTailwindCssFill,
+  RiWordpressFill,
 } from "react-icons/ri";
 import { IoLogoElectron } from "react-icons/io5";
+import { FaElementor } from "react-icons/fa";
 
 export const projects = [
-
   {
-    id: 3,
+    id: 2,
     title: "PT. Manunggal Teknik Persada Company Profile",
     description:
       "PT. Manunggal Teknik Persada specializes in manufacturing supplies and construction consulting. With a focus on quality and precision, the company also offers professional maintenance and repair services, catering to diverse industrial and construction needs.",
     thumbnail: img3,
     images: [img31, img32, img33],
     techs: [RiJavascriptFill, RiReactjsFill, RiTailwindCssFill],
+  },
+  {
+    id: 3,
+    title: "Gearbox Electro Company Profile",
+    description:
+      "Gearbox Electro specializes in manufacturing high-quality electrical components and systems. With a strong commitment to innovation and customer satisfaction, the company offers a wide range of products tailored to meet the diverse needs of the electrical industry.",
+    thumbnail: img4,
+    images: [img41, img42, img43],
+    techs: [RiWordpressFill, FaElementor],
   },
   {
     id: 4,
@@ -93,5 +118,23 @@ export const projects = [
       RiTailwindCssFill,
       SiMysql,
     ],
+  },
+  {
+    id: 8,
+    title: "CMM Hospital System",
+    description:
+      "CMM Hospital System is a web application designed to monitor and manage hospital room and bed assignments in real time. It helps medical and administrative staff track room availability, patient status, and doctor activities through an intuitive and informative dashboard. With its interactive interface and structured workflow, the system enhances operational efficiency and accuracy in hospital data management.",
+    thumbnail: img1,
+    images: [img11, img12, img13],
+    techs: [BiLogoTypescript, RiReactjsFill, RiTailwindCssFill],
+  },
+  {
+    id: 9,
+    title: "Retail Management System",
+    description:
+      "This project is a web application designed to streamline daily retail operations. It provides comprehensive tools for managing inventory, sales, purchases, orders, and financial reports. Equipped with an interactive dashboard to monitor cashflow, product performance, and operational activities in real time, this system enables business owners to make faster, data-driven decisions with improved accuracy and efficiency.",
+    thumbnail: img2,
+    images: [img21, img22, img23, img24, img25, img26],
+    techs: [BiLogoTypescript, RiReactjsFill, RiTailwindCssFill],
   },
 ];

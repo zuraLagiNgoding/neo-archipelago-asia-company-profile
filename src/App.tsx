@@ -1,12 +1,19 @@
-import { ArrowRight, Bezier2, Gear, Github, Instagram, JournalText } from "react-bootstrap-icons";
+import {
+  ArrowRight,
+  Bezier2,
+  Gear,
+  Github,
+  Instagram,
+  JournalText,
+} from "react-bootstrap-icons";
 import { projects } from "./data/projects";
 import hightlightImage from "./img/highlight.jpg";
 import React from "react";
 import clsx from "clsx";
 import { XIcon } from "lucide-react";
 import { motion } from "framer-motion";
-import LogoMark from '@/assets/Mark.svg';
-import LogoType from '@/assets/Mark + Type.svg';
+import LogoMark from "@/assets/Mark.svg";
+import LogoType from "@/assets/Mark + Type.svg";
 
 interface ProjectType {
   thumbnail: string;
@@ -71,7 +78,7 @@ function App() {
       <div
         className={clsx(
           "fixed flex flex-col p-8 h-screen max-h-screen overflow-auto sm:w-2/5 w-full bg-white right-0 transition-transform duration-1000 shadow-2xl z-50 space-y-8",
-          !selectedProject && "translate-x-[100rem]"
+          !selectedProject && "translate-x-[100rem]",
         )}
       >
         <div className="w-full flex justify-end">
@@ -102,7 +109,7 @@ function App() {
           <h1 className="text-lg font-light tracking-wider">Preview</h1>
           <div className="flex flex-col gap-8">
             {selectedProject?.images.map((image, index) => (
-              <img src={image} alt={index.toString()} />
+              <img src={image} alt={index.toString()} key={index} />
             ))}
           </div>
         </div>
@@ -112,7 +119,11 @@ function App() {
       </div>
       <div className="md:h-screen w-full ">
         <div className="fixed flex justify-between items-center w-full py-6 px-6 md:px-14 font-medium z-[48] backdrop-blur">
-          <img src={LogoMark} alt="logo" className="size-10 sm:size-14 drop-shadow-white-thin" />
+          <img
+            src={LogoMark}
+            alt="logo"
+            className="size-10 sm:size-14 drop-shadow-white-thin"
+          />
           {/* <div className="flex items-center gap-6 invisible md:visible">
             <a href="https://github.com/zuraLagiNgoding/">
               <Github size={20} />
@@ -154,14 +165,14 @@ function App() {
             initial="initial"
             className="flex flex-col  gap-8"
           >
-            <img src={LogoType} alt="logo" className="max-w-3xl"/>
+            <img src={LogoType} alt="logo" className="max-w-3xl" />
             <p className="md:text-xl text-primary/65 xl:w-1/2 w-full text-justify">
               {/* Hi there! i'm a junior web developer that passionate about turning ideas into
               functional, beautiful websites. Check out my work and let’s create
               something amazing together! */}
               To deliver exceptional web development solutions by combining
               technical expertise with creative design, fostering digital
-              transformation and driving business growth. 
+              transformation and driving business growth.
             </p>
           </motion.div>
           <motion.button
@@ -204,47 +215,65 @@ function App() {
             whileInView="animate"
             className="text-justify opacity-75 lg:w-1/2"
           >
-            Neo Archipelago Asia is a forward-thinking technology and multimedia company committed to shaping the future through innovation and creativity. We specialize in delivering cutting-edge IT solutions and multimedia experiences that empower businesses, elevate brands, and connect people.
+            Neo Archipelago Asia is a forward-thinking technology and multimedia
+            company committed to shaping the future through innovation and
+            creativity. We specialize in delivering cutting-edge IT solutions
+            and multimedia experiences that empower businesses, elevate brands,
+            and connect people.
           </motion.p>
         </div>
         <div className="w-full flex flex-col items-center z-10 space-y-6">
-          <motion.h1 variants={fade}
+          <motion.h1
+            variants={fade}
             initial={{ opacity: 0, y: 40, filter: "blur(20px)" }}
-            whileInView="animate" className="md:text-3xl text-xl font-medium text-center">
-          ── Our Mission
+            whileInView="animate"
+            className="md:text-3xl text-xl font-medium text-center"
+          >
+            ── Our Mission
           </motion.h1>
           <div className="grid md:grid-cols-3 gap-6 w-fit">
-            <motion.div 
+            <motion.div
               variants={fade}
               initial="initial"
-              whileInView="animate" 
+              whileInView="animate"
               className="flex flex-col bg-white/75 rounded-xl items-center py-6 px-10 max-w-sm"
             >
-              <JournalText size={28} className="text-sky-600"/>
+              <JournalText size={28} className="text-sky-600" />
               <p className="text-xl font-medium mb-4">Research</p>
-              <p>Explore and gather insights through thorough investigation, observation, and analysis to understand challenges and opportunities.</p>
+              <p>
+                Explore and gather insights through thorough investigation,
+                observation, and analysis to understand challenges and
+                opportunities.
+              </p>
             </motion.div>
-            <motion.div 
+            <motion.div
               variants={fade}
               initial="initial"
-              whileInView="animate" 
-              transition={{delay: 0.2}} 
+              whileInView="animate"
+              transition={{ delay: 0.2 }}
               className="flex flex-col bg-white/75 rounded-xl items-center py-6 px-10 max-w-sm"
             >
-              <Bezier2 size={28} className="text-sky-600"/>
+              <Bezier2 size={28} className="text-sky-600" />
               <p className="text-xl font-medium mb-4">Design</p>
-              <p>Transform research findings into structured concepts, strategies, and blueprints that are both functional and innovative.</p>
+              <p>
+                Transform research findings into structured concepts,
+                strategies, and blueprints that are both functional and
+                innovative.
+              </p>
             </motion.div>
-            <motion.div 
+            <motion.div
               variants={fade}
               initial="initial"
-              whileInView="animate" 
-              transition={{delay: 0.4}} 
+              whileInView="animate"
+              transition={{ delay: 0.4 }}
               className="flex flex-col bg-white/75 rounded-xl items-center py-6 px-10 max-w-sm"
             >
-              <Gear size={28} className="text-sky-600"/>
+              <Gear size={28} className="text-sky-600" />
               <p className="text-xl font-medium mb-4">Transform</p>
-              <p>Implement and evolve ideas into impactful solutions that drive meaningful change and lasting value.</p>
+              <p>
+                Implement and evolve ideas into impactful solutions that drive
+                meaningful change and lasting value.
+              </p>
             </motion.div>
           </div>
         </div>
@@ -294,7 +323,12 @@ function App() {
           </div>
           <div>
             <div className="flex items-center gap-6 ">
-              <a href="mailto:neoarchipelagoasia@gmail.com" className="text-sky-600">neoarchipelagoasia@gmail.com</a>
+              <a
+                href="mailto:neoarchipelagoasia@gmail.com"
+                className="text-sky-600"
+              >
+                neoarchipelagoasia@gmail.com
+              </a>
               <a href="https://github.com/gtap-id">
                 <Github size={20} />
               </a>
