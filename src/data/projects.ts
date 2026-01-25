@@ -1,4 +1,4 @@
-import { SiMysql } from "react-icons/si";
+import { SiExpress, SiMysql, SiTauri } from "react-icons/si";
 import img3 from "../img/projects/3.png";
 import img31 from "../img/projects/31.png";
 import img32 from "../img/projects/32.png";
@@ -7,6 +7,10 @@ import img4 from "../img/projects/4.png";
 import img41 from "../img/projects/41.png";
 import img42 from "../img/projects/42.png";
 import img43 from "../img/projects/43.png";
+import img6 from "../img/projects/6.png";
+import img61 from "../img/projects/61.png";
+import img62 from "../img/projects/62.png";
+import img63 from "../img/projects/63.png";
 import img1 from "../img/projects/1.png";
 import img11 from "../img/projects/11.png";
 import img12 from "../img/projects/12.png";
@@ -136,5 +140,21 @@ export const projects = [
     thumbnail: img2,
     images: [img21, img22, img23, img24, img25, img26],
     techs: [BiLogoTypescript, RiReactjsFill, RiTailwindCssFill],
+  },
+  {
+    id: 10,
+    title: "Neo Frame",
+    description:
+      "Neo Frame Apps is a web-based photo booth system that lets you design custom photo frames and use them directly in a guided photo-taking flow. The app provides a frame editor with shape tools, layer control, background and sticker support, plus a live preview that matches the final booth output. Users can select a frame, follow an on-screen countdown and pose guide, and capture photos that fit multi-slot layouts like photo strips or collages. The system is built for kiosk and desktop use with a simple and touch-friendly UI.",
+    thumbnail: img6,
+    images: [img6, img61, img62, img63],
+    techs: [
+      BiLogoTypescript,
+      RiReactjsFill,
+      RiTailwindCssFill,
+      SiTauri,
+      RiNodejsLine,
+      SiExpress,
+    ],
   },
 ];
