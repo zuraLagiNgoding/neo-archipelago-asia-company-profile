@@ -5,6 +5,7 @@ import {
   Github,
   Instagram,
   JournalText,
+  Whatsapp,
 } from "react-bootstrap-icons";
 import { projects } from "./data/projects";
 import hightlightImage from "./img/highlight.jpg";
@@ -329,10 +330,10 @@ function App() {
               >
                 neoarchipelagoasia@gmail.com
               </a>
-              <a href="https://github.com/gtap-id">
-                <Github size={20} />
+              <a href="https://wa.me/6285179927185">
+                <Whatsapp size={20} />
               </a>
-              <a href="https://www.instagram.com/z.zuraaa_/">
+              <a href="https://www.instagram.com/neoarchipelago.asia/">
                 <Instagram size={20} />
               </a>
             </div>
